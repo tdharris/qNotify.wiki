@@ -6,9 +6,11 @@ qNotify should be installed on a SLES 11 SP3 server (likely with the developer t
 * A running instance of qmon, configured for the team.
 * Git-core package (I believe this can be installed with zypper)
 * NodeJS
-* npm (package manager for nodejs)
+* npm (package manager for nodejs)<br>
 
-1. Install & configure **qmon**
+**Install Dependencies**:<br>
+
+1. Install & configure **qmon**<br>
 qNotify depends on a running instance of qmon. It essentially passes in terminal commands to update the notification list of qmon and relies on qmon to do the actual notifying: http://proetus.provo.novell.com/qmon/
 
 1. Install the **git-core** package
@@ -46,7 +48,7 @@ git clone https://github.com/tdharris/qNotify.git</pre>
         "certificate": "./ssl/certificate.pem",
         "logDirectory": "./logs"
 }</pre>
-_Note: Set listenHttp to false if wallboard is being run on the server (Apache listening on http:80)_
+_Note: Set listenHttp to false if wallboard is being run on the server (Apache listening on http:80). Otherwise, stick with the defaults._
 
 ### Run qNotify
 * From a terminal window: 
