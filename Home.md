@@ -1,0 +1,35 @@
+# qNotify
+qNotify is designed to work in parallel with a configured & running instance of qmon. qNotify is a web-application that is built on nodejs. Node.js essentially provides a javascript backend server and is built on the Chromium engine. I used nodejs and a module called express instead of dealing with apache and tomcat.
+
+### qNotify dependencies
+qNotify should be installed on a SLES 11 SP3 server (likely with the developer tools installed) with the following dependencies:
+* A running instance of qmon, configured for the team.
+* Git-core package (I believe this can be installed with zypper)
+* NodeJS
+* npm (package manager for nodejs)
+
+1. Install & configure **qmon**
+qNotify depends on a running instance of qmon. It essentially passes in terminal commands to update the notification list of qmon and relies on qmon to do the actual notifying: http://proetus.provo.novell.com/qmon/
+
+1. Install the **git-core** package
+<pre>zypper install git-core
+OR
+zypper addrepo http://download.opensuse.org/repositories/devel:/tools:/scm/SLE_11_SP2/devel:tools:scm.repo
+zypper install git-core</pre>
+
+1. Install **NodeJS**
+I believe node.js can be installed on SUSE with the following (otherwise, here are the binaries: http://nodejs.org/download/):
+<pre>sudo zypper ar http://download.opensuse.org/repositories/devel:/languages:/nodejs/openSUSE_13.1/ Node.js
+sudo zypper in nodejs nodejs-devel</pre>
+
+1. Install **npm**
+To install npm (a package manager for node.js):
+<pre>curl -L https://npmjs.org/install.sh | sh</pre>
+
+### Install qNotify:
+1. Clone the qNotify repository using the git clone command:
+<pre>cd /srv/www/
+git clone https://github.com/tdharris/qNotify.git</pre>
+1. While in the qNotify directory, install nodejs dependencies with npm:
+<pre>npm install</pre>
+
