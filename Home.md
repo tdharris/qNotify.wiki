@@ -33,7 +33,8 @@ To install npm (a package manager for node.js):
 <pre>cd /srv/www/
 git clone https://github.com/tdharris/qNotify.git</pre>
 1. While in the qNotify directory, install nodejs dependencies with npm:
-<pre>npm install</pre>
+<pre>cd qNotify
+npm install</pre>
 1. Install the rcnotify script:
 <pre>cd rc
 ./make-rc-sles.sh</pre>
