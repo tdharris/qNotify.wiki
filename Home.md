@@ -13,18 +13,18 @@ qNotify should be installed on a SLES 11 SP3 server (likely with the developer t
 1. Install & configure **qmon**<br>
 qNotify depends on a running instance of qmon. It essentially passes in terminal commands to update the notification list of qmon and relies on qmon to do the actual notifying: http://proetus.provo.novell.com/qmon/
 
-1. Install the **git-core** package
+1. Install **git-core**
 <pre>zypper install git-core
 OR
 zypper addrepo http://download.opensuse.org/repositories/devel:/tools:/scm/SLE_11_SP2/devel:tools:scm.repo
 zypper install git-core</pre>
 
-1. Install **NodeJS**
+1. Install **NodeJS**<br>
 I believe node.js can be installed on SUSE with the following (otherwise, here are the binaries: http://nodejs.org/download/):
 <pre>sudo zypper ar http://download.opensuse.org/repositories/devel:/languages:/nodejs/openSUSE_13.1/ Node.js
 sudo zypper in nodejs nodejs-devel</pre>
 
-1. Install **npm**
+1. Install **npm**<br>
 To install npm (a package manager for node.js):
 <pre>curl -L https://npmjs.org/install.sh | sh</pre>
 
