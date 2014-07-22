@@ -36,6 +36,18 @@ git clone https://github.com/tdharris/qNotify.git</pre>
 <pre>cd rc
 ./make-rc-sles.sh</pre>
 
+### Configure qNotify:
+* In the qNotify directory, there is a config.json file:
+<pre>{
+        "listenHttp": true,
+        "httpPort": 80,
+        "httpsPort": 443,
+        "privateKey": "./ssl/privatekey.pem",
+        "certificate": "./ssl/certificate.pem",
+        "logDirectory": "./logs"
+}</pre>
+_Note: Set listenHttp to false if wallboard is being run on the server (Apache listening on http:80)_
+
 ### Run qNotify
 * From a terminal window: 
 <pre>rcnotify {start|stop|status|log|users}</pre>
