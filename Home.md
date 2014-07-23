@@ -3,7 +3,7 @@ qNotify is designed to work in parallel with a configured & running instance of 
 ### qNotify dependencies
 I have qNotify installed on a SLES 11 SP3 server with the following dependencies:
 * qmon - configured for the team.
-* Git-core package (I believe this can be installed with zypper)
+* Git-core
 * NodeJS
 * npm (package manager for nodejs)<br>
 _Note: If there are some library/package problems, consider installing the SLES Development Tools/Kit._
@@ -15,15 +15,15 @@ _Note: If there are some library/package problems, consider installing the SLES 
 qNotify depends on a running instance of qmon. It essentially passes in terminal commands to update the notification list of qmon and relies on qmon to do the actual notifying: http://proetus.provo.novell.com/qmon/
 
 1. Install **git-core**
-<pre>zypper install git-core
+<pre>zypper in git-core
 OR
-zypper addrepo http://download.opensuse.org/repositories/devel:/tools:/scm/SLE_11_SP2/devel:tools:scm.repo
-zypper install git-core</pre>
+zypper ar http://download.opensuse.org/repositories/devel:/tools:/scm/SLE_11_SP3/devel:tools:scm.repo
+zypper in git-core</pre>
 
 1. Install **NodeJS**<br>
 I believe node.js can be installed on SUSE with the following (otherwise, here are the binaries: http://nodejs.org/download/):
-<pre>sudo zypper ar http://download.opensuse.org/repositories/devel:/languages:/nodejs/openSUSE_13.1/ Node.js
-sudo zypper in nodejs nodejs-devel</pre>
+<pre>zypper ar http://download.opensuse.org/repositories/devel:/languages:/nodejs/SLE_11_SP3/devel:languages:nodejs.repo
+zypper in nodejs nodejs-devel</pre>
 
 1. Install **npm**<br>
 To install npm (a package manager for node.js):
