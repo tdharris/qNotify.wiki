@@ -13,8 +13,14 @@ _Note: Although I don't anticipate any dependency issues, if there are any probl
 
 **Install Dependencies**:<br>
 
-1. Install & configure **qmon**<br>
+1. Install & configure **qmon**<br> 
 qNotify depends on a running instance of qmon. It essentially passes in terminal commands to update the notification list of qmon and relies on qmon to do the actual notifying: <pre>http://proetus.provo.novell.com/qmon/</pre>
+Edit /etc/qmon.conf:
+<pre>EmailAddress="null"
+EmailAlert=1
+ReplyAddress="notify@mymobile.lab.novel.com"
+BomgarEmailAlert=1
+EmailContent="SGR,severity,respond,brief"
 
 1. Install **git-core**
 <pre>zypper in git-core</pre>
