@@ -14,7 +14,7 @@ _Note: Although I don't anticipate any dependency issues, if there are any probl
 **Install Dependencies**:<br>
 
 1. Install & configure **qmon**<br>
-qNotify depends on a running instance of qmon. It essentially passes in terminal commands to update the notification list of qmon and relies on qmon to do the actual notifying: http://proetus.provo.novell.com/qmon/
+qNotify depends on a running instance of qmon. It essentially passes in terminal commands to update the notification list of qmon and relies on qmon to do the actual notifying: <pre>http://proetus.provo.novell.com/qmon/</pre>
 
 1. Install **git-core**
 <pre>zypper in git-core</pre>
@@ -38,10 +38,10 @@ _Note: If needed, here are the binaries: http://nodejs.org/download/_
 git clone https://github.com/tdharris/qNotify.git</pre>
 1. While in the qNotify directory, install its' dependencies with npm:
 <pre>cd qNotify
-npm install</pre>
-1. Install the rcnotify script:
-<pre>cd rc
-./make-rc-sles.sh</pre>
+npm install --unsafe-perm</pre>
+_Note: --unsafe-perm allows npm to run the ./rc/make-rc-sles.sh script to install for rc commands._<br><br>
+1. Configure automatic startup:
+<pre>chkconfig qnotify on</pre>
 
 ### Configure qNotify:
 * In the qNotify directory, there is a config.json file:
@@ -57,6 +57,6 @@ _Note: Set listenHttp to false if wallboard is being run on the server (Apache l
 
 ### Run qNotify
 * From a terminal window: 
-<pre>rcnotify {start|stop|status|log|users}</pre>
+<pre>rcqnotify {start|stop|restart|status}</pre>
 * OR From the qNotify directory:
-<pre>npm start</pre>
+<pre>npm {start|stop|restart|status}</pre>
