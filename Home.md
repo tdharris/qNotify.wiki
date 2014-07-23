@@ -2,7 +2,7 @@ qNotify is designed to work in parallel with a configured & running instance of 
 
 ### qNotify dependencies
 I have qNotify installed on a SLES 11 SP3 server with the following dependencies:
-* A running instance of qmon, configured for the team.
+* qmon - configured for the team.
 * Git-core package (I believe this can be installed with zypper)
 * NodeJS
 * npm (package manager for nodejs)<br>
