@@ -1,4 +1,3 @@
-# qNotify
 qNotify is designed to work in parallel with a configured & running instance of qmon. qNotify is a web-application that is built on nodejs. Node.js essentially provides a javascript backend server and is built on the Chromium engine. I used nodejs and a module called express instead of dealing with apache and tomcat.
 
 ### qNotify dependencies
