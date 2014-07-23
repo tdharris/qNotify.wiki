@@ -15,25 +15,26 @@ _Note: If there are some library/package problems, consider installing the SLES 
 qNotify depends on a running instance of qmon. It essentially passes in terminal commands to update the notification list of qmon and relies on qmon to do the actual notifying: http://proetus.provo.novell.com/qmon/
 
 1. Install **git-core**
-<pre>zypper in git-core
-OR
-zypper ar http://download.opensuse.org/repositories/devel:/tools:/scm/SLE_11_SP3/devel:tools:scm.repo
+<pre>zypper in git-core</pre>
+or if the repository is missing:
+<pre>zypper ar http://download.opensuse.org/repositories/devel:/tools:/scm/SLE_11_SP3/devel:tools:scm.repo
 zypper in git-core</pre>
 
 1. Install **NodeJS**<br>
-I believe node.js can be installed on SUSE with the following (otherwise, here are the binaries: http://nodejs.org/download/):
+<pre>zypper in nodejs-devel</pre>
+or if the repository is missing:
 <pre>zypper ar http://download.opensuse.org/repositories/devel:/languages:/nodejs/SLE_11_SP3/devel:languages:nodejs.repo
 zypper in nodejs nodejs-devel</pre>
+_Note: If needed, here are the binaries: http://nodejs.org/download/_
 
 1. Install **npm**<br>
-To install npm (a package manager for node.js):
 <pre>curl -L https://npmjs.org/install.sh | sh</pre>
 
 ### Install qNotify:
 1. Clone the qNotify repository using the git clone command:
 <pre>cd /srv/www/
 git clone https://github.com/tdharris/qNotify.git</pre>
-1. While in the qNotify directory, install nodejs dependencies with npm:
+1. While in the qNotify directory, install its' dependencies with npm:
 <pre>cd qNotify
 npm install</pre>
 1. Install the rcnotify script:
