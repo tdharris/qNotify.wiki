@@ -1,4 +1,4 @@
-qNotify is a single-page sign-in webapp permitting Novell engineers to receive qmon texts and email notifications for their appropriate queues.It has been designed to work in parallel with a configured & running instance of qmon. 
+qNotify is a single-page sign-in webapp permitting Novell engineers to receive qmon texts and email notifications for their appropriate queues. It has been designed to work in parallel with a configured & running instance of qmon. 
 
 qNotify is a web-application that is built on [Node.js](http://nodejs.org/), which is a platform built on Chrome's JavaScript runtime for building fast, scalable network applications. I used nodejs and a module called [Express.js](http://expressjs.com/) instead of dealing with apache, tomcat, etc. Suffice it to say, nodejs is taking over enterprise web-development for good reasons.
 
