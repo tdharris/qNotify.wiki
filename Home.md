@@ -1,11 +1,13 @@
-qNotify is designed to work in parallel with a configured & running instance of qmon. qNotify is a web-application that is built on nodejs. Node.js essentially provides a javascript backend server and is built on the Chromium engine. I used nodejs and a module called express instead of dealing with apache and tomcat.
+qNotify is designed to work in parallel with a configured & running instance of qmon. qNotify is a web-application that is built on nodejs. [NodeJS](http://nodejs.org/) is a platform built on Chrome's JavaScript runtime for easily building fast, scalable network applications. I used nodejs and a module called express instead of dealing with apache and tomcat. Suffice it to say, nodejs is taking over enterprise web-development and for good reason.
 
 ### qNotify dependencies
-qNotify should be installed on a SLES 11 SP3 server (likely with the developer tools installed) with the following dependencies:
+I have qNotify installed on a SLES 11 SP3 server with the following dependencies:
 * A running instance of qmon, configured for the team.
 * Git-core package (I believe this can be installed with zypper)
 * NodeJS
 * npm (package manager for nodejs)<br>
+_Note: If there are some library/package problems, consider installing the SLES Development Tools/Kit._
+<br>
 
 **Install Dependencies**:<br>
 
