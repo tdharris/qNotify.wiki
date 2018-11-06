@@ -22,31 +22,31 @@ ReplyAddress="notify@mymobile.lab.novel.com"
 BomgarEmailAlert=1
 EmailContent="SGR,severity,respond,brief"</pre>
 
-1. Install **git-core**
+2. Install **git-core**
 <pre>zypper in git-core</pre>
 or if the repository is missing:
 <pre>zypper ar http://download.opensuse.org/repositories/devel:/tools:/scm/SLE_11_SP3/devel:tools:scm.repo
 zypper in git-core</pre>
 
-1. Install **NodeJS**<br>
+3. Install **NodeJS**<br>
 <pre>zypper in nodejs-devel</pre>
 or if the repository is missing:
 <pre>zypper ar http://download.opensuse.org/repositories/devel:/languages:/nodejs/SLE_11_SP3/devel:languages:nodejs.repo
 zypper in nodejs nodejs-devel</pre>
 _Note: If needed, here are the binaries: http://nodejs.org/download/_
 
-1. Install **npm**<br>
+4. Install **npm**<br>
 <pre>curl -L https://npmjs.org/install.sh | sh</pre>
 
 ### Install qNotify:
 1. Clone the qNotify repository using the git clone command:
 <pre>cd /srv/www/
 git clone https://github.com/tdharris/qNotify.git</pre>
-1. While in the qNotify directory, install its' dependencies with npm:
+2. While in the qNotify directory, install its' dependencies with npm:
 <pre>cd qNotify
 npm install --unsafe-perm</pre>
 _Note: --unsafe-perm allows npm to run the ./rc/make-rc-sles.sh script to install for rc commands._<br><br>
-1. Configure automatic startup:
+3. Configure automatic startup:
 <pre>chkconfig qnotify on</pre>
 
 ### Configure qNotify:
