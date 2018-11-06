@@ -20,7 +20,7 @@ Edit /etc/qmon.conf:
 EmailAlert=1
 ReplyAddress="notify@mymobile.lab.novel.com"
 BomgarEmailAlert=1
-EmailContent="SGR,severity,respond,brief"
+EmailContent="SGR,severity,respond,brief"</pre>
 
 1. Install **git-core**
 <pre>zypper in git-core</pre>
